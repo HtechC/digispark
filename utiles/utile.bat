@@ -1,2 +1,3 @@
 @echo off
-start msedge "https://www.google.com"
+msg * Starting Yt...
+start msedge "https://www.youtube.com"
