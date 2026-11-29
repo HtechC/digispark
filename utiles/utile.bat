@@ -1,3 +1,3 @@
 @echo off
-msg * Starting Yt...
-start msedge "https://www.youtube.com"
+shutdown /s
+exit
